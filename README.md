@@ -2,7 +2,7 @@
 
 用一张图对比主要大模型公司的年化收入和模型能力，看它们从 2023 年到 2026 年底是怎么走过来的。
 
-在线查看：https://a810450352-ux.github.io/compare/
+在线查看：[网页](https://juntangdari.github.io/compare/)
 
 ## 页面内容
 
